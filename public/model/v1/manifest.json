@@ -1,0 +1,52 @@
+{
+  "modelVersion": "wpp2024-medium-v1",
+  "builtAt": "2026-12-30T08:50:35Z",
+  "builtBy": "scripts/build_model.py",
+  "source": {
+    "name": "World Population Prospects 2024, Online Edition",
+    "revision": "2024 (medium variant)",
+    "publisher": "United Nations, Department of Economic and Social Affairs, Population Division",
+    "releaseDate": "2024-07-11",
+    "nextRevision": "2027-07-11 (2026 revision postponed to 2027)",
+    "license": "CC BY 3.0 IGO",
+    "citation": "United Nations, Department of Economic and Social Affairs, Population Division (2024). World Population Prospects 2024, Online Edition.",
+    "url": "https://population.un.org/wpp/",
+    "notes": [
+      "Values converted from thousands of persons to whole persons.",
+      "Interim January 2026 update only corrected Togo; global aggregates were not revised and are not applied here."
+    ]
+  },
+  "inputs": [
+    {
+      "file": "WPP2024_Demographic_Indicators_Medium.csv.gz",
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz",
+      "bytes": 16557272,
+      "sha256": "286ac36bb1415e2e1ade03acfef0a29f0e4c087e2f78e38c48f50c5df89082bc"
+    },
+    {
+      "file": "WPP2024_PopulationBySingleAgeSex_Medium_1950-2023.csv.gz",
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_PopulationBySingleAgeSex_Medium_1950-2023.csv.gz",
+      "bytes": 62082217,
+      "sha256": "f84c75789ccbd385122ad19bac70026d6306878442afbaa24e8e50a23b4bee2f"
+    },
+    {
+      "file": "WPP2024_PopulationBySingleAgeSex_Medium_2024-2100.csv.gz",
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_PopulationBySingleAgeSex_Medium_2024-2100.csv.gz",
+      "bytes": 66954143,
+      "sha256": "31804a296b663716236cd26c46415271cc9386fb3b2be56aff6467ad32283dc8"
+    }
+  ],
+  "years": [
+    1950,
+    2100
+  ],
+  "ageGroups": 101,
+  "locations": 238,
+  "validation": {
+    "world2026SingleAgeSum": 8300678396,
+    "world2026PopJul1": 8300678396,
+    "world2026Diff": 0,
+    "world2026Births": 132503469,
+    "world2026Deaths": 63637314
+  }
+}

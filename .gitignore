@@ -1,0 +1,26 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# runtime data
+/data/app.db
+/data/app.db-*
+/data/raw/
+/data/tmp/
+.env
+.env.local
+
+# misc
+.DS_Store
+Thumbs.db
+/screenshots/
+
+# vercel
+.vercel
+.env*
+!.env.example
