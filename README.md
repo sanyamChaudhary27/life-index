@@ -2,6 +2,8 @@
 
 **Where do you stand in the story of us?**
 
+**Live app:** https://life-index-sigma.vercel.app
+
 Life Index is a full-stack web app that places you among everyone alive right now. Enter your birth date, optional minute, time zone, country of birth and the group you want to compare with, and get a live seniority rank — how many living people were born before you — built from UN World Population Prospects 2024 data. Create an account to track your rank over time, see your rank through your whole life, inspect humanity's age shape, and explore what-if scenarios.
 
 Stack: Next.js 16 (App Router, Turbopack) · React 19 · TypeScript · Tailwind CSS v4 · better-sqlite3 locally / libSQL (Turso) hosted · bcryptjs · Zod.
